@@ -32,4 +32,4 @@ Two datasets were used:
 
 ## Future Improvements
 - Add multiple features (humidity, location, etc.)
-- Use advanced models
+- Use advanced models# Ice-Cream-Prediction---Project
